@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Memória</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Jogo de Memória</h1>
+            <div class="stats">
+                <div class="moves">Movimentos: <span id="moves">0</span></div>
+                <div class="timer">Tempo: <span id="timer">00:00</span></div>
+            </div>
+        </header>
+        
+        <main>
+            <div class="game-board" id="gameBoard">
+                <!-- Cartas serão geradas dinamicamente -->
+            </div>
+            
+            <div class="controls">
+                <button id="newGame">Novo Jogo</button>
+                <button id="easyMode">Fácil (4x3)</button>
+                <button id="mediumMode">Médio (4x4)</button>
+                <button id="hardMode">Difícil (6x4)</button>
+            </div>
+        </main>
+        
+        <div class="modal" id="winModal">
+            <div class="modal-content">
+                <h2>Parabéns!</h2>
+                <p>Você completou o jogo em <span id="finalMoves">0</span> movimentos e <span id="finalTime">00:00</span>!</p>
+                <button id="playAgain">Jogar Novamente</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
